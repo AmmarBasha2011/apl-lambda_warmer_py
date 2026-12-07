@@ -1,0 +1,20 @@
+{
+  "name": "lambda_warmer_py",
+  "package": "lambda-warmer-py",
+  "version": "1.0.0",
+  "title": "مكتبة lambda_warmer_py — مكتبة lambdawarmer للغة APL للغة APL",
+  "description": "مكتبة lambdawarmer للغة APL. كلمات عربية للغة APL تلف حزمة lambdawarmer.",
+  "entry": "lambda_warmer_py_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "lambda-warmer-py"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "lambda_warmer_py"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-lambda_warmer_py"
+}
