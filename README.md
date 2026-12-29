@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة lambda_warmer_py للغة APL
 
 مكتبة lambdawarmer للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `lambdawarmer`.
